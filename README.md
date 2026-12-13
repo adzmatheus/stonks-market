@@ -12,7 +12,7 @@
     </tr>
     <tr>
         <th>Close yesterday </th>
-        <td width="200px"> BRL 165566.44 </td>
+        <td width="200px"> BRL 165566 </td>
     </tr>
     <tr>
         <th>Price today</th>
@@ -21,7 +21,7 @@
 </table>
 
 
-*Updated at: 2026-12-12T03:05:29Z*
+*Updated at: 2026-12-13T01:52:46Z*
 
 ## GitHub Actions: Embed up-to-date Stonks in your README
 <details>
