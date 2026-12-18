@@ -8,20 +8,20 @@
     </tr>
     <tr>
         <th> Stonks </th>
-        <td> <div align="center"> <img src="https://github.com/adzmatheus/stonks-market/blob/main/assets/income.svg"/> </div> </td>
+        <td> <div align="center"> <img src="https://github.com/adzmatheus/stonks-market/blob/main/assets/expense.svg"/> </div> </td>
     </tr>
     <tr>
         <th>Close yesterday </th>
-        <td width="200px"> BRL 163610 </td>
+        <td width="200px"> BRL 165026.19 </td>
     </tr>
     <tr>
         <th>Price today</th>
-        <td> BRL 165552.55 </td>
+        <td> BRL 164468.33 </td>
     </tr>
 </table>
 
 
-*Updated at: 2026-12-17T16:20:53Z*
+*Updated at: 2026-12-18T16:06:22Z*
 
 ## GitHub Actions: Embed up-to-date Stonks in your README
 <details>
