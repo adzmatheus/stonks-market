@@ -16,12 +16,12 @@
     </tr>
     <tr>
         <th>Price today</th>
-        <td> BRL 166715.06 </td>
+        <td> BRL 166987.44 </td>
     </tr>
 </table>
 
 
-*Updated at: 2026-12-23T17:05:34Z*
+*Updated at: 2026-12-24T17:06:01Z*
 
 ## GitHub Actions: Embed up-to-date Stonks in your README
 <details>
