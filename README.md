@@ -21,7 +21,7 @@
 </table>
 
 
-*Updated at: 2026-12-24T17:06:01Z*
+*Updated at: 2026-12-25T17:07:33Z*
 
 ## GitHub Actions: Embed up-to-date Stonks in your README
 <details>
